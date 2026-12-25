@@ -1,4 +1,4 @@
-name: Update profile art
+name: Update profile metrics
 
 on:
   schedule:
@@ -26,13 +26,19 @@ jobs:
           GH_PROFILE_USER: ${{ github.repository_owner }}
         run: python scripts/fetch_contributions.py
 
-      - name: Render heatmap
-        run: python scripts/render_heatmap_svg.py
+      - name: Count commits by language
+        env:
+          GH_PROFILE_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/count_language_commits.py
+
+      - name: Render metrics
+        run: python scripts/render_metrics_svg.py
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/contributions.json contrib-heatmap.svg
-          git diff --staged --quiet || git commit -m "chore: refresh contribution graph"
+          git add data/contributions.json data/language_commits.json metrics
+          git diff --staged --quiet || git commit -m "chore: refresh profile metrics"
           git push

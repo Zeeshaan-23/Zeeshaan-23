@@ -1,0 +1,50 @@
+{
+  "commits_read": 351,
+  "repositories": 15,
+  "languages": [
+    {
+      "name": "JavaScript",
+      "commits": 108
+    },
+    {
+      "name": "Python",
+      "commits": 99
+    },
+    {
+      "name": "CSS",
+      "commits": 98
+    },
+    {
+      "name": "HTML",
+      "commits": 48
+    },
+    {
+      "name": "TypeScript",
+      "commits": 38
+    },
+    {
+      "name": "Go",
+      "commits": 19
+    },
+    {
+      "name": "Jupyter Notebook",
+      "commits": 5
+    },
+    {
+      "name": "Shell",
+      "commits": 4
+    },
+    {
+      "name": "EJS",
+      "commits": 3
+    },
+    {
+      "name": "PowerShell",
+      "commits": 2
+    },
+    {
+      "name": "C++",
+      "commits": 1
+    }
+  ]
+}
