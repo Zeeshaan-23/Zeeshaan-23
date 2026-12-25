@@ -1,14 +1,14 @@
 {
-  "commits_read": 351,
-  "repositories": 15,
+  "commits_read": 361,
+  "repositories": 18,
   "languages": [
     {
       "name": "JavaScript",
-      "commits": 108
+      "commits": 109
     },
     {
       "name": "Python",
-      "commits": 99
+      "commits": 100
     },
     {
       "name": "CSS",
@@ -16,11 +16,11 @@
     },
     {
       "name": "HTML",
-      "commits": 48
+      "commits": 52
     },
     {
       "name": "TypeScript",
-      "commits": 38
+      "commits": 42
     },
     {
       "name": "Go",
@@ -44,6 +44,10 @@
     },
     {
       "name": "C++",
+      "commits": 1
+    },
+    {
+      "name": "SQL",
       "commits": 1
     }
   ]
