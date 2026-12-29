@@ -1,48 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 442" width="840" height="442" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<title>417 contributions in the last year. Commits by language: Python 114, JavaScript 111, CSS 100, HTML 53, TypeScript 43, Go 19, Jupyter Notebook 5, Shell 4, EJS 3, PowerShell 2, C++ 1, SQL 1.</title>
+<title>425 contributions in the last year. Commits by language: Python 115, JavaScript 114, CSS 102, HTML 56, TypeScript 43, Go 24, Jupyter Notebook 5, Shell 4, EJS 3, PowerShell 2, C++ 1, SQL 1.</title>
 <rect x="0.5" y="0.5" width="839" height="441" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="28" y="40" font-size="15" fill="#f0f6fc" font-weight="600">Total contributions</text>
-<text x="28" y="239" font-size="72" fill="#f0f6fc" font-weight="600">417</text>
+<text x="28" y="239" font-size="72" fill="#f0f6fc" font-weight="600">425</text>
 <text x="31" y="267" font-size="14" fill="#9198a1" >in the last year</text>
-<text x="28" y="422" font-size="12" fill="#9198a1" >Updated 28 Dec 2026</text>
+<text x="28" y="422" font-size="12" fill="#9198a1" >Updated 29 Dec 2026</text>
 <path d="M272 24V418" stroke="#30363d"/>
 <text x="300" y="40" font-size="15" fill="#f0f6fc" font-weight="600">Commits by language</text>
 <text x="300" y="60" font-size="12" fill="#9198a1" >A commit counts once for each language it touches</text>
 <text x="300" y="90" font-size="13" fill="#f0f6fc" >Python</text>
 <path d="M430 78h326.0a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-326.0z" fill="#c08d34"/>
-<text x="768.0" y="90" font-size="13" fill="#f0f6fc" >114</text>
+<text x="768.0" y="90" font-size="13" fill="#f0f6fc" >115</text>
 <text x="300" y="117" font-size="13" fill="#f0f6fc" >JavaScript</text>
-<path d="M430 105h317.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-317.3z" fill="#c08d34"/>
-<text x="759.3" y="117" font-size="13" fill="#f0f6fc" >111</text>
+<path d="M430 105h323.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-323.1z" fill="#c08d34"/>
+<text x="765.1" y="117" font-size="13" fill="#f0f6fc" >114</text>
 <text x="300" y="144" font-size="13" fill="#f0f6fc" >CSS</text>
-<path d="M430 132h285.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-285.5z" fill="#c08d34"/>
-<text x="727.5" y="144" font-size="13" fill="#f0f6fc" >100</text>
+<path d="M430 132h288.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-288.7z" fill="#c08d34"/>
+<text x="730.7" y="144" font-size="13" fill="#f0f6fc" >102</text>
 <text x="300" y="171" font-size="13" fill="#f0f6fc" >HTML</text>
-<path d="M430 159h149.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-149.4z" fill="#c08d34"/>
-<text x="591.4" y="171" font-size="13" fill="#f0f6fc" >53</text>
+<path d="M430 159h156.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-156.7z" fill="#c08d34"/>
+<text x="598.7" y="171" font-size="13" fill="#f0f6fc" >56</text>
 <text x="300" y="198" font-size="13" fill="#f0f6fc" >TypeScript</text>
-<path d="M430 186h120.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-120.5z" fill="#c08d34"/>
-<text x="562.5" y="198" font-size="13" fill="#f0f6fc" >43</text>
+<path d="M430 186h119.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-119.4z" fill="#c08d34"/>
+<text x="561.4" y="198" font-size="13" fill="#f0f6fc" >43</text>
 <text x="300" y="225" font-size="13" fill="#f0f6fc" >Go</text>
-<path d="M430 213h51.0a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-51.0z" fill="#c08d34"/>
-<text x="493.0" y="225" font-size="13" fill="#f0f6fc" >19</text>
+<path d="M430 213h64.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-64.9z" fill="#c08d34"/>
+<text x="506.9" y="225" font-size="13" fill="#f0f6fc" >24</text>
 <text x="300" y="252" font-size="13" fill="#f0f6fc" >Jupyter Notebook</text>
-<path d="M430 240h10.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-10.5z" fill="#c08d34"/>
-<text x="452.5" y="252" font-size="13" fill="#f0f6fc" >5</text>
+<path d="M430 240h10.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-10.3z" fill="#c08d34"/>
+<text x="452.3" y="252" font-size="13" fill="#f0f6fc" >5</text>
 <text x="300" y="279" font-size="13" fill="#f0f6fc" >Shell</text>
-<path d="M430 267h7.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-7.6z" fill="#c08d34"/>
-<text x="449.6" y="279" font-size="13" fill="#f0f6fc" >4</text>
+<path d="M430 267h7.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-7.5z" fill="#c08d34"/>
+<text x="449.5" y="279" font-size="13" fill="#f0f6fc" >4</text>
 <text x="300" y="306" font-size="13" fill="#f0f6fc" >EJS</text>
-<path d="M430 294h4.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-4.7z" fill="#c08d34"/>
-<text x="446.7" y="306" font-size="13" fill="#f0f6fc" >3</text>
+<path d="M430 294h4.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-4.6z" fill="#c08d34"/>
+<text x="446.6" y="306" font-size="13" fill="#f0f6fc" >3</text>
 <text x="300" y="333" font-size="13" fill="#f0f6fc" >PowerShell</text>
-<path d="M430 321h2.9a2.894736842105263 2.894736842105263 0 0 1 2.894736842105263 2.894736842105263v8.210526315789474a2.894736842105263 2.894736842105263 0 0 1 -2.894736842105263 2.894736842105263h-2.9z" fill="#c08d34"/>
-<text x="443.8" y="333" font-size="13" fill="#f0f6fc" >2</text>
+<path d="M430 321h2.9a2.869565217391304 2.869565217391304 0 0 1 2.869565217391304 2.869565217391304v8.26086956521739a2.869565217391304 2.869565217391304 0 0 1 -2.869565217391304 2.869565217391304h-2.9z" fill="#c08d34"/>
+<text x="443.7" y="333" font-size="13" fill="#f0f6fc" >2</text>
 <text x="300" y="360" font-size="13" fill="#f0f6fc" >C++</text>
 <path d="M430 348h1.5a1.5 1.5 0 0 1 1.5 1.5v11.0a1.5 1.5 0 0 1 -1.5 1.5h-1.5z" fill="#c08d34"/>
 <text x="441" y="360" font-size="13" fill="#f0f6fc" >1</text>
 <text x="300" y="387" font-size="13" fill="#f0f6fc" >SQL</text>
 <path d="M430 375h1.5a1.5 1.5 0 0 1 1.5 1.5v11.0a1.5 1.5 0 0 1 -1.5 1.5h-1.5z" fill="#c08d34"/>
 <text x="441" y="387" font-size="13" fill="#f0f6fc" >1</text>
-<text x="300" y="422" font-size="12" fill="#9198a1" >396 commits across 18 public repositories</text>
+<text x="300" y="422" font-size="12" fill="#9198a1" >403 commits across 18 public repositories</text>
 </svg>
