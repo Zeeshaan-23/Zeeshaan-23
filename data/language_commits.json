@@ -1,14 +1,14 @@
 {
-  "commits_read": 403,
+  "commits_read": 405,
   "repositories": 18,
   "languages": [
     {
-      "name": "Python",
+      "name": "JavaScript",
       "commits": 115
     },
     {
-      "name": "JavaScript",
-      "commits": 114
+      "name": "Python",
+      "commits": 115
     },
     {
       "name": "CSS",
